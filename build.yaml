@@ -20,17 +20,4 @@
 ---
 include:
 
-  - board: adafruit_kb2040
-    shield: isolaetion
-
-## To build with ZMK Studio support, uncomment the following block
-## by removing the leading '#' from each line.
-
-#  - board: adafruit_kb2040
-#    shield: isolaetion
-#    snippet: studio-rpc-usb-uart
-#    cmake-args: -DCONFIG_ZMK_STUDIO=y
-#    artifact-name: isolaetion_with_studio
-
-  - board: adafruit_kb2040
-    shield: settings_reset
+  - board: isolaetion
